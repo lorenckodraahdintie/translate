@@ -1,0 +1,5 @@
+{
+  "name": "PHP Language File Translator",
+  "description": "An automation script to translate a PHP language file (e.g., language.php) into another language using AI. Users can upload their file, select a target language, and download the translated version.",
+  "requestFramePermissions": []
+}
